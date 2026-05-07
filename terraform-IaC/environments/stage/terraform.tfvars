@@ -1,0 +1,13 @@
+aws_region             = "us-east-1"
+project_name           = "learning-terraform"
+environment            = "stage"
+vpc_cidr               = "10.20.0.0/16"
+ami_id                 = "ami-0c02fb55956c7d316"
+instance_type          = "t3.micro"
+s3_bucket_name         = "learning-terraform-stage-bucket-001"
+s3_force_destroy       = false
+db_name                = "appdb"
+db_username            = "appadmin"
+db_instance_class      = "db.t3.micro"
+db_allocated_storage   = 20
+db_publicly_accessible = false
